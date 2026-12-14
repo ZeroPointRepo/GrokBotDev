@@ -40,6 +40,14 @@
     "icon": null
   },
   {
+    "slug": "searchtools",
+    "name": "search.tools",
+    "url": "https://search.tools",
+    "tagline": "Free & open-source SEO tools, agent skills and MCP servers.",
+    "tint": "sand",
+    "icon": "searchtools.svg"
+  },
+  {
     "slug": "stayingapi",
     "name": "StayingAPI",
     "url": "https://stayingapi.com",
