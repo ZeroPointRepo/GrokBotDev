@@ -6,7 +6,7 @@ tagline: "macOS menu bar helper for Grok Bot voice: wake word, Call key, Mute ke
 category: personal
 subcategory: home
 install_steps:
-  - "On a Mac with macOS 13 or later and Grok Bot in Applications, download Hey-Grok-mac.zip from https://github.com/DadinDenialHQ/hey-grok/releases/latest (v1.2.5)."
+  - "On a Mac with macOS 13 or later and Grok Bot in Applications, download Hey-Grok-mac.zip from https://github.com/DadinDenialHQ/hey-grok/releases/latest (v1.3.0)."
   - "Unzip, drag Hey Grok.app into Applications, then open it. The app is not notarized, so the first launch is right-click and Open, or allow it in System Settings > Privacy & Security."
   - "Grant Accessibility when macOS asks, or add Hey Grok under System Settings > Privacy & Security > Accessibility. Without it the app cannot press Grok Bot's voice buttons."
   - "If Say 'hey Grok' is on, allow Microphone and Speech Recognition when asked. Speech stays on the Mac."
@@ -25,13 +25,13 @@ source_url: https://x.com/DadInDenial/status/2134161073552941446
 pricing_note: "Free. Public source on GitHub. The repository has no LICENSE file."
 setup_minutes: 5
 added_at: "2026-12-19T16:32:17Z"
-updated_at: "2026-12-19T16:32:17Z"
+updated_at: "2026-12-19T18:20:27Z"
 status: proposed
 ---
 
 ## What it does
 
-Hey Grok is a macOS menu bar companion for Grok Bot voice chat. It stays in the menu bar with no Dock icon and works by pressing Grok Bot's own buttons through macOS Accessibility. Saying "hey Grok" starts a voice chat, or unmutes a muted one. The Call key (default F4) starts or ends a voice chat. The Mute key (default F5) mutes and unmutes during a call; holding it works as push-to-talk. Both keys can be changed in Settings. Auto-close hangs up an idle voice chat after 15 minutes by default, or after 1, 5, 10, 15, 30, 45, or 60 minutes, or Never. The menu bar icon shows whether a call is live or muted. Current release: v1.2.5. Requires macOS 13 or later and Grok Bot installed. The v1.2.5 release notes say the prebuilt zip is for Apple silicon (M1 or newer).
+Hey Grok is a macOS menu bar companion for Grok Bot voice chat. It stays in the menu bar with no Dock icon and works by pressing Grok Bot's own buttons through macOS Accessibility. Saying "hey Grok" starts a voice chat, or unmutes a muted one. The Call key (default F4) starts or ends a voice chat. If you have already typed text in Grok Bot's message bar, the Call key keeps it: it starts voice and puts your text back in the bar. The Mute key (default F5) mutes and unmutes during a call; holding it works as push-to-talk. Both keys can be changed in Settings. Auto-close hangs up an idle voice chat after 15 minutes by default, or after 1, 5, 10, 15, 30, 45, or 60 minutes, or Never. The menu bar icon shows whether a call is live or muted. Current release: v1.3.0. Requires macOS 13 or later and Grok Bot installed. The prebuilt zip is for Apple silicon (M1 or newer).
 
 ## Use it in Grok Bot
 
