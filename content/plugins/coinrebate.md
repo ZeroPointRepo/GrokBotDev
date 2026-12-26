@@ -23,8 +23,6 @@ featured: false
 sponsor: false
 added_at: "2026-12-26T10:35:00Z"
 updated_at: "2026-12-26T10:35:00Z"
-verified_at: "2026-12-26T10:35:00Z"
-status: live
 ---
 
 ## What it does
